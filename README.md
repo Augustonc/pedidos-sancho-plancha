@@ -1,5 +1,7 @@
 # 🌭 Sancho Plancha | Menú Digital y Pedidos por WhatsApp
 
+[Probá la web haciendo click ACÁ](https://pedidos-sancho-plancha.vercel.app/)
+
 Aplicación web estática, super simple, diseñada como menú digital interactivo para **Sancho Plancha** (comida rápida con servicio de *Take Away* y envío a domicilio). Permite a los clientes explorar el catálogo de comidas, personalizar cada ítem con aderezos u opciones específicas, gestionar un carrito de compras en tiempo real y enviar el pedido estructurado directamente por WhatsApp.
 
 ---
