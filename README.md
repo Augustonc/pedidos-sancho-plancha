@@ -1,6 +1,6 @@
 # 🌭 Sancho Plancha | Menú Digital y Pedidos por WhatsApp
 
-Aplicación web estática super simple diseñada como menú digital interactivo para **Sancho Plancha** (servicio de *Take Away* y envío a domicilio). Permite a los clientes explorar el catálogo de comidas, personalizar cada ítem con aderezos u opciones específicas, gestionar un carrito de compras en tiempo real y enviar el pedido estructurado directamente por WhatsApp.
+Aplicación web estática, super simple, diseñada como menú digital interactivo para **Sancho Plancha** (comida rápida con servicio de *Take Away* y envío a domicilio). Permite a los clientes explorar el catálogo de comidas, personalizar cada ítem con aderezos u opciones específicas, gestionar un carrito de compras en tiempo real y enviar el pedido estructurado directamente por WhatsApp.
 
 ---
 
@@ -24,9 +24,63 @@ Aplicación web estática super simple diseñada como menú digital interactivo 
 
 ## 📁 Estructura del proyecto
 
-```text
+```
 pedidos-sancho-plancha/
 ├── index.html      # Estructura principal, carrito flotante y modales de opciones/checkout
 ├── style.css       # Estilos visuales, variables de tema y diseño responsivo
 ├── script.js       # Datos del menú, lógica del carrito, personalización y envío a WhatsApp
 └── README.md       # Documentación del proyecto
+```
+## ⚙️ Instalación y uso local
+
+Al tratarse de un proyecto frontend puro sin dependencias externas ni pasos de compilación, puede ejecutarse directamente en cualquier navegador:
+
+### 1. Clonar el repositorio:
+
+```bash
+git clone [https://github.com/augustonc/pedidos-sancho-plancha.git](https://github.com/augustonc/pedidos-sancho-plancha.git)
+```
+
+### 2. Acceder al directorio:
+
+```bash
+cd pedidos-sancho-plancha
+```
+### 3. Ejecutar:
+
+Abrí el archivo ```text index.html``` directamente en tu navegador web o levantá un servidor local (por ejemplo, con la extensión Live Server de VS Code o ```text python3 -m http.server```).
+
+## 🔧 Personalización y mantenimiento:
+
+Toda la configuración operativa del negocio se centraliza en ```text script.js```:
+
+### 1. Actualizar teléfono de recepción de pedidos:
+   
+Modificá la constante ```text PHONE_NUMBER``` en ```text script.js``` utilizando el formato internacional sin signos ni espacios (código de país + código de área + número):
+
+```JavaScript
+const PHONE_NUMBER = "5492622272680";
+```
+
+2. Editar productos, precios o categorías:
+   
+Modificá el arreglo ```text menuData``` en ```text script.js```. Nota: Mantené el nombre exacto de la categoría ```text "Panchos"``` si deseás conservar la regla condicional que habilita la opción "Lluvia de Papas":
+
+```JavaScript
+const menuData = [
+    {
+        category: "Panchos",
+        items: [
+            { id: 1, name: "Pancho Simple", price: 3000, desc: "Clásico" }
+        ]
+    }
+];
+```
+
+3. Modificar horarios de atención:
+   
+Editá la etiqueta ```text <p class="status">``` dentro de ```text index.html```:
+
+```html
+<p class="status">Todos los días de 18:30 - 12:30hs</p>
+```
